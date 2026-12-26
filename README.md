@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <img src="./dusk.gif" width="100%" alt="Xyplixt · A red lotus at sunset, drifting petals and light on the water">
+</p>
 
-<!--
-**Xyplixt/xyplixt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Hey, I’m Xyplixt.</h3>
 
-Here are some ideas to get you started:
+<p align="center">I build Android apps on Arch Linux.<br>
+I like software that works offline and interfaces that feel a little handmade.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">I draw inspiration from temple carvings, Japanese crests and the way light moves on water.<br>
+My favorite part of building an app is getting the small interactions to feel right.</p>
+
+<p align="center"><strong>Currently building</strong> &nbsp;·&nbsp; <a href="https://github.com/Xyplixt/XynTime">XynTime</a>, an offline screen time tracker.</p>
