@@ -9,7 +9,7 @@
 <g transform="translate(458 38)" stroke="#f33747" stroke-width="1.2" fill="none" opacity=".66"><path transform="rotate(0)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(22.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(45)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(67.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(90)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(112.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(135)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(157.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(180)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(202.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(225)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(247.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(270)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(292.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(315)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/><path transform="rotate(337.5)" d="M0 -3 Q-6 -13 0 -26 Q6 -13 0 -3Z"/></g>
 <path d="M26 73H494" stroke="#472027"/>
 <g transform="translate(0 109)">
-<text x="26" y="7" font-size="21" font-weight="500">Kotlin</text>
+<text x="26" y="7" font-size="21" font-weight="500">Python</text>
 <g transform="translate(233 0)">
 <rect x="0" y="-6" width="255" height="12" rx="4" fill="#30212a"/>
 <g class="bar" style="animation-delay:0s">
